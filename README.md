@@ -77,10 +77,10 @@ dotnet test
 
 ## Project structure
 
-- `RoadNetworkLab.Core` — simulation logic.
-- `RoadNetworkLab.Web` — Blazor WebAssembly application.
-- `RoadNetworkLab.Tests` — automated tests.
-- Console application — command-line interface.
+- `RoadNetworkLab.Core` - simulation logic.
+- `RoadNetworkLab.Web` - Blazor WebAssembly application.
+- `RoadNetworkLab.Tests` - automated tests.
+- Console application - command-line interface.
 
 ## Version
 
